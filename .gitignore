@@ -1,0 +1,52 @@
+# Virtual machines
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.ova
+*.ovf
+*.iso
+*.qcow2
+*.vmem
+*.vmsn
+*.vmss
+*.sav
+
+# Terraform state, plans and variables (may contain secrets)
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+.terraform/
+crash.log
+crash.*.log
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+.aws/
+credentials
+*.pem
+*.key
+*.ppk
+id_rsa*
+id_ed25519*
+
+# Raw scan reports (may contain account data)
+reports/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Operating system and editors
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
